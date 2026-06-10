@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta property="og:title" content="Constella — A Galaxy of Human Thoughts" />
+  <meta property="og:description" content="Every thought becomes a star. Every star, a constellation." />
+  <meta property="og:url" content="https://phenomenal-gumption-5af8c5.netlify.app" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Constella" />
+  <meta name="twitter:description" content="Every thought becomes a star. Every star, a constellation." />
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Constella — A Galaxy of Human Thoughts</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Space+Mono:wght@400;700&family=Syne:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Syne:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      background: #00000f;
+      overflow: hidden;
+    }
+
+    #nebula {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 20% 50%, rgba(76, 29, 149, 0.18) 0%, transparent 70%),
+        radial-gradient(ellipse 60% 80% at 80% 30%, rgba(14, 116, 144, 0.15) 0%, transparent 70%),
+        radial-gradient(ellipse 90% 40% at 50% 80%, rgba(109, 40, 217, 0.12) 0%, transparent 70%);
+    }
+  </style>
+</head>
+
+<body>
+  <div id="nebula"></div>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
